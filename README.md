@@ -1,10 +1,12 @@
-- Hi, I’m @rrdoue (Roger Ray Doue) -- I go by Ray
-- I’m interested in using GitHub source control and Python to build on previous PERL and source control knowledge and experience
-- I’m currently learning more about moving over to Python
-- I’m unsure what to collaborate on yet, since for the most part I'm a little new at most of this.
-- You can reach me via my email address here, thanks.
+### Ray Doue (`@rrdoue`)
 
-<!---
-rrdoue/rrdoue is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Enterprise Applications Administrator | Enterprise Platform Lifecycle | Python and REST API Automation**
+
+I'm an enterprise applications administrator with 15+ years of experience deploying, upgrading, and automating mission-critical platforms across Linux (RHEL) and Windows Server environments. 
+
+* **My focus:** Enterprise application administration, system upgrades, and automating routine operational tasks with Python, Shell, and REST APIs. Looking for opportunities in CI/CD & SCM workflows.
+* **Featured work here:**
+  * **Automation & CLI Tooling:** Python CLI [utilities](https://github.com/rrdoue/webmethods_cli) (published to Test PyPI) and REST API-driven [deployment scripts](https://github.com/rrdoue/wm_api_example) for automated health checks and artifact rollouts.
+  * **Operational Documentation:** [about webMethods Integration Server](https://github.com/rrdoue/fastapi_exp/blob/main/z_non-python_resources/webmethods/about_webMethods.md) — Comprehensive setup, configuration, and troubleshooting guide for enterprise integration workflows.
+* **Location:** Southeast Kansas / Greater Kansas City Metro
+* **Connect:** [LinkedIn](https://www.linkedin.com/in/ray-doue-695864/) | rrdoue@gmail.com
